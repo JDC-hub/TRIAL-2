@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Ruins",
+  "description": "A pixel-art tactical RPG and real-time army command game across Brindle Hollow, Reedwater, Karrowgate, Aqualis, and Greywatch Keep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
